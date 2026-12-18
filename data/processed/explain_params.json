@@ -1,0 +1,14 @@
+{
+  "best_params": {
+    "n_estimators": 650,
+    "learning_rate": 0.018893128740520224,
+    "max_depth": 2,
+    "min_child_weight": 1.7298897849888686,
+    "subsample": 0.7315082613480303,
+    "colsample_bytree": 0.6061570999736515,
+    "reg_lambda": 0.14269624411165246
+  },
+  "moran_residual": 0.6911474701784924,
+  "moran_p": 0.001,
+  "seed": 20261126
+}

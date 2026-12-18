@@ -1,0 +1,17 @@
+{
+  "explained_model": "LightGBM",
+  "additivity_max_abs_error": 3.9968028886505635e-15,
+  "fold_rank_stability_mean_spearman": 0.7937062937062939,
+  "fold_rank_stability_min_spearman": 0.6573426573426573,
+  "residual_moran_i": 0.7001806754179889,
+  "residual_moran_p": 0.001,
+  "interaction_model": "LightGBM",
+  "interaction_share_pct": 51.16010529927595,
+  "top_features": [
+    "Distance to mall",
+    "Offices, 5 km",
+    "Hotels, 5 km",
+    "Distance to interchange",
+    "Residents within 5 km (log)"
+  ]
+}

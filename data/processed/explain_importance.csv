@@ -1,0 +1,12 @@
+feature,label,mean_abs_shap,share_pct,spearman_feature_vs_shap
+dist_mall_km,Distance to mall,0.2966671,32.47434,-0.9788241495636025
+dist_interchange_km,Distance to interchange,0.115500264,12.643109,-0.9831745591446812
+hotel_1km,"Hotels, 1 km",0.09566546,10.471915,0.7148542421159572
+office_1km,"Offices, 1 km",0.083080865,9.094356,0.5972674135330603
+log_pop_density,Population density (log),0.07948488,8.700726,-0.9368612902617326
+dist_hospital_km,Distance to hospital,0.070478156,7.714814,-0.5120365367360071
+dist_centre_km,Distance to city centre,0.06703433,7.3378386,-0.003700280827237201
+fuel_2km,"Petrol stations, 2 km",0.039573204,4.331837,-0.542568212623337
+road_km_per_km2,Road density,0.02632361,2.8814852,0.4461992761648922
+hr_share,High-rise share,0.02478131,2.712659,0.46797384228336436
+commercial_1km,"Commercial buildings, 1 km",0.014954012,1.6369245,0.002883483742263508

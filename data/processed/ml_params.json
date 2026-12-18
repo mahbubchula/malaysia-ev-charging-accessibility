@@ -1,0 +1,219 @@
+{
+  "selected": "Elastic net",
+  "shortlist": [
+    "Elastic net",
+    "Extra trees",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "features": [
+    "log_pop_density",
+    "hr_share",
+    "road_km_per_km2",
+    "log_pop_5km",
+    "commercial_5km",
+    "office_5km",
+    "hotel_5km",
+    "fuel_5km",
+    "dist_mall_km",
+    "dist_hospital_km",
+    "dist_interchange_km",
+    "dist_centre_km"
+  ],
+  "labels": {
+    "log_pop_density": "Population density, cell (log)",
+    "hr_share": "High-rise share, cell",
+    "road_km_per_km2": "Road density, cell",
+    "log_pop_5km": "Residents within 5 km (log)",
+    "commercial_5km": "Commercial buildings, 5 km",
+    "office_5km": "Offices, 5 km",
+    "hotel_5km": "Hotels, 5 km",
+    "fuel_5km": "Petrol stations, 5 km",
+    "dist_mall_km": "Distance to mall",
+    "dist_hospital_km": "Distance to hospital",
+    "dist_interchange_km": "Distance to interchange",
+    "dist_centre_km": "Distance to city center"
+  },
+  "seed": 20261126,
+  "final_params": {
+    "Elastic net": {
+      "alpha": 0.03155292671992408,
+      "l1_ratio": 0.04559210736094868
+    },
+    "Extra trees": {
+      "max_depth": 13,
+      "min_samples_leaf": 1,
+      "max_features": 0.5435215835396163
+    },
+    "XGBoost": {
+      "n_estimators": 450,
+      "learning_rate": 0.1797618400872687,
+      "max_depth": 2,
+      "min_child_weight": 1.8807902971281576,
+      "subsample": 0.6522943455416294,
+      "colsample_bytree": 0.6589588000754834,
+      "reg_lambda": 0.9892959223712126
+    },
+    "LightGBM": {
+      "n_estimators": 650,
+      "learning_rate": 0.016697507335928133,
+      "num_leaves": 28,
+      "min_child_samples": 9,
+      "subsample": 0.6019859907512894,
+      "colsample_bytree": 0.7515325235079494,
+      "reg_lambda": 0.13363951732585877
+    }
+  },
+  "fold_params": {
+    "Elastic net": [
+      {
+        "alpha": 0.09416936199795506,
+        "l1_ratio": 0.009002563441565761
+      },
+      {
+        "alpha": 0.0942410275057168,
+        "l1_ratio": 0.11124324000062595
+      },
+      {
+        "alpha": 0.03381666760422201,
+        "l1_ratio": 0.08837554085919924
+      },
+      {
+        "alpha": 0.026498605036426454,
+        "l1_ratio": 0.010843184617194197
+      },
+      {
+        "alpha": 0.033275389826841716,
+        "l1_ratio": 0.0002779886736150733
+      }
+    ],
+    "Extra trees": [
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "max_features": 0.5318799418566368
+      },
+      {
+        "max_depth": 6,
+        "min_samples_leaf": 15,
+        "max_features": 0.991772419210692
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 0.5598171523822928
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 0.8080928275989121
+      },
+      {
+        "max_depth": 14,
+        "min_samples_leaf": 1,
+        "max_features": 0.862667930188662
+      }
+    ],
+    "XGBoost": [
+      {
+        "n_estimators": 400,
+        "learning_rate": 0.011622145356997779,
+        "max_depth": 2,
+        "min_child_weight": 3.9652949171340754,
+        "subsample": 0.786420634858877,
+        "colsample_bytree": 0.9166077905580453,
+        "reg_lambda": 3.678854427488839
+      },
+      {
+        "n_estimators": 650,
+        "learning_rate": 0.054099995538355254,
+        "max_depth": 2,
+        "min_child_weight": 3.47797282767545,
+        "subsample": 0.9508812969693297,
+        "colsample_bytree": 0.755394296359939,
+        "reg_lambda": 1.7381803642698868
+      },
+      {
+        "n_estimators": 400,
+        "learning_rate": 0.018375633095441418,
+        "max_depth": 3,
+        "min_child_weight": 3.6863991619769823,
+        "subsample": 0.9980472689205856,
+        "colsample_bytree": 0.8462603546971,
+        "reg_lambda": 16.971480859692747
+      },
+      {
+        "n_estimators": 500,
+        "learning_rate": 0.036829223437216556,
+        "max_depth": 3,
+        "min_child_weight": 2.9803592322716197,
+        "subsample": 0.8795907554068519,
+        "colsample_bytree": 0.7460176289807849,
+        "reg_lambda": 3.391037483195789
+      },
+      {
+        "n_estimators": 350,
+        "learning_rate": 0.016811466385616272,
+        "max_depth": 4,
+        "min_child_weight": 1.8398860483345718,
+        "subsample": 0.9948618543794019,
+        "colsample_bytree": 0.8010690182193893,
+        "reg_lambda": 0.1359069477858276
+      }
+    ],
+    "LightGBM": [
+      {
+        "n_estimators": 350,
+        "learning_rate": 0.011017943807280566,
+        "num_leaves": 36,
+        "min_child_samples": 49,
+        "subsample": 0.7099098049622959,
+        "colsample_bytree": 0.6090238296778716,
+        "reg_lambda": 12.470926596884457
+      },
+      {
+        "n_estimators": 500,
+        "learning_rate": 0.02935423180113767,
+        "num_leaves": 7,
+        "min_child_samples": 30,
+        "subsample": 0.8860173861934599,
+        "colsample_bytree": 0.8584939170922887,
+        "reg_lambda": 7.403788672513266
+      },
+      {
+        "n_estimators": 150,
+        "learning_rate": 0.019908338776637925,
+        "num_leaves": 6,
+        "min_child_samples": 13,
+        "subsample": 0.9420043336689256,
+        "colsample_bytree": 0.6672390767329827,
+        "reg_lambda": 8.922229445114032
+      },
+      {
+        "n_estimators": 150,
+        "learning_rate": 0.039237715218086895,
+        "num_leaves": 9,
+        "min_child_samples": 7,
+        "subsample": 0.6117908836977709,
+        "colsample_bytree": 0.823816053777557,
+        "reg_lambda": 1.1057611563304606
+      },
+      {
+        "n_estimators": 250,
+        "learning_rate": 0.012636424680050877,
+        "num_leaves": 23,
+        "min_child_samples": 19,
+        "subsample": 0.9342424716079734,
+        "colsample_bytree": 0.8454175092851266,
+        "reg_lambda": 0.4245731914955429
+      }
+    ]
+  },
+  "picked_inside_folds": [
+    "Elastic net",
+    "XGBoost",
+    "XGBoost",
+    "XGBoost",
+    "Elastic net"
+  ]
+}

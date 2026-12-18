@@ -1,0 +1,7 @@
+reference,compared_with,blocks,median_block_rmse_reference,median_block_rmse_other,blocks_where_reference_better,wilcoxon_stat,p_value
+Elastic net (tuned),Extra trees (tuned),25,0.3980337295290961,0.2563845547403375,4,42.0,0.0006313323974609375
+Elastic net (tuned),XGBoost (tuned),25,0.3980337295290961,0.3164319497406932,8,82.0,0.029578447341918945
+Elastic net (tuned),LightGBM (tuned),25,0.3980337295290961,0.22568315206616238,7,59.0,0.0041751861572265625
+Elastic net (tuned),Linear regression (default),25,0.3980337295290961,0.506263132438407,20,51.0,0.0018156766891479492
+Elastic net (tuned),Mean baseline (default),25,0.3980337295290961,0.6335461587082154,23,10.0,2.562999725341797e-06
+Elastic net (tuned),Explainable boosting (default),25,0.3980337295290961,0.3632244869956474,9,151.0,0.7711594104766846

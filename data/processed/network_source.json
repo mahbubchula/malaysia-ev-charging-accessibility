@@ -1,0 +1,22 @@
+{
+  "source": "Geofabrik extract of OpenStreetMap",
+  "file": "malaysia-singapore-brunei-2026-11-24.osm.pbf",
+  "bytes": 253773340,
+  "file_time": "2026-11-26",
+  "road_classes": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "living_street",
+    "motorway_link",
+    "trunk_link",
+    "primary_link",
+    "secondary_link",
+    "tertiary_link"
+  ],
+  "licence": "ODbL, (c) OpenStreetMap contributors"
+}

@@ -1,0 +1,67 @@
+model,feature_a,feature_b,mean_abs_interaction,pct_of_all_attribution
+LightGBM,Distance to mall,"Commercial buildings, 5 km",0.07972664643774684,3.4833936014417737
+LightGBM,Distance to mall,"Petrol stations, 5 km",0.07935437112383924,3.4671282559847434
+LightGBM,Distance to city center,"Offices, 5 km",0.05908129589044747,2.5813629102080804
+LightGBM,Distance to city center,Distance to mall,0.05806676755551393,2.537036431316882
+LightGBM,Distance to mall,Residents within 5 km (log),0.0527823996673749,2.3061533563140832
+LightGBM,Distance to mall,"Offices, 5 km",0.042448088139410346,1.8546296028356717
+LightGBM,Distance to mall,"Hotels, 5 km",0.03614515748402114,1.579243777690529
+LightGBM,"Offices, 5 km",Residents within 5 km (log),0.03538720153830186,1.5461273854996838
+LightGBM,Distance to city center,"Hotels, 5 km",0.03148849146988083,1.3757860716101207
+LightGBM,"Petrol stations, 5 km","Hotels, 5 km",0.030828900603521957,1.3469674180469362
+LightGBM,Distance to interchange,Distance to mall,0.0307524717231237,1.3436281094864972
+LightGBM,Distance to hospital,"Offices, 5 km",0.02738061094304839,1.1963057424854209
+LightGBM,"Commercial buildings, 5 km",Residents within 5 km (log),0.024994508182780404,1.0920528300794021
+LightGBM,"Hotels, 5 km","Offices, 5 km",0.02425949660706326,1.0599389166735755
+LightGBM,"Hotels, 5 km",Residents within 5 km (log),0.02239646109796308,0.9785397074803766
+LightGBM,Distance to interchange,Distance to hospital,0.020997623671582876,0.9174221068007236
+LightGBM,Distance to city center,Residents within 5 km (log),0.020357806285393153,0.8894673904201124
+LightGBM,Distance to city center,"Petrol stations, 5 km",0.018792497562553346,0.8210763739526289
+LightGBM,Distance to hospital,Distance to mall,0.01854035750417886,0.8100599433707324
+LightGBM,Distance to interchange,"Offices, 5 km",0.018263237695285085,0.797952104746326
+LightGBM,"Offices, 5 km","Commercial buildings, 5 km",0.017741312713459637,0.775148309235587
+LightGBM,Distance to city center,Distance to interchange,0.01768990526931786,0.7729022300388434
+LightGBM,Distance to interchange,Residents within 5 km (log),0.017242017335754957,0.7533332398499206
+LightGBM,Distance to hospital,"Population density, cell (log)",0.01600687881469792,0.6993679244455676
+LightGBM,Distance to hospital,Residents within 5 km (log),0.0158769079801716,0.6936892762947697
+LightGBM,"Petrol stations, 5 km","Commercial buildings, 5 km",0.01489810931722575,0.6509238879089981
+LightGBM,Distance to city center,Distance to hospital,0.014659654677209154,0.6405053966719876
+LightGBM,Distance to mall,"Population density, cell (log)",0.014601276820909326,0.6379547682411342
+LightGBM,Distance to city center,"Commercial buildings, 5 km",0.01427669940458585,0.6237734255444168
+LightGBM,Distance to hospital,"Hotels, 5 km",0.013796296339548679,0.6027837936254302
+LightGBM,Distance to interchange,"Petrol stations, 5 km",0.013724040733871765,0.5996268225783689
+LightGBM,"Hotels, 5 km","Commercial buildings, 5 km",0.013609476829363625,0.594621329562537
+LightGBM,Distance to interchange,"Road density, cell",0.01348015680219522,0.5889711162987891
+LightGBM,Distance to hospital,"Commercial buildings, 5 km",0.01343664931161366,0.5870701995905347
+LightGBM,"Petrol stations, 5 km","Offices, 5 km",0.01340757002455717,0.5857996757820844
+LightGBM,Distance to interchange,"Commercial buildings, 5 km",0.01331774184904727,0.5818749290909677
+LightGBM,Distance to hospital,"Petrol stations, 5 km",0.013113570735500483,0.5729543437872393
+LightGBM,"Offices, 5 km","Road density, cell",0.012852995658841758,0.5615693728235231
+LightGBM,"Hotels, 5 km","Population density, cell (log)",0.011176593732696118,0.48832450421438
+LightGBM,Distance to interchange,"Hotels, 5 km",0.01026805350181522,0.4486288269432416
+LightGBM,"Offices, 5 km","Population density, cell (log)",0.010228393912704331,0.4468960316343037
+LightGBM,Distance to mall,"Road density, cell",0.009040520297787987,0.3949958008532178
+LightGBM,Distance to interchange,"Population density, cell (log)",0.009006046686151207,0.3934895897737399
+LightGBM,"Commercial buildings, 5 km","Road density, cell",0.008697437614205496,0.3800059313659832
+LightGBM,"Petrol stations, 5 km",Residents within 5 km (log),0.007764139625638943,0.33922854529908353
+LightGBM,Distance to city center,"Road density, cell",0.0077362763839801275,0.3380111525948071
+LightGBM,"Petrol stations, 5 km","Road density, cell",0.007708101406841416,0.33678013963400993
+LightGBM,"Road density, cell","Population density, cell (log)",0.007307578219778841,0.3192805962645012
+LightGBM,Distance to hospital,"Road density, cell",0.007295339548883722,0.31874586779176284
+LightGBM,Distance to city center,"Population density, cell (log)",0.007261823352866144,0.3172814878389015
+LightGBM,Distance to mall,"High-rise share, cell",0.007003425877970327,0.3059916600222552
+LightGBM,"Hotels, 5 km","Road density, cell",0.006604842269352029,0.2885768601537485
+LightGBM,Residents within 5 km (log),"Population density, cell (log)",0.006276466110933429,0.27422954391494814
+LightGBM,Residents within 5 km (log),"Road density, cell",0.006089763657357239,0.26607219425558926
+LightGBM,"Petrol stations, 5 km","Population density, cell (log)",0.00588912258176655,0.25730584235033593
+LightGBM,"Commercial buildings, 5 km","Population density, cell (log)",0.005804047194662238,0.25358875311705503
+LightGBM,"Offices, 5 km","High-rise share, cell",0.0051235330441517695,0.22385592546789868
+LightGBM,"Commercial buildings, 5 km","High-rise share, cell",0.004141627876195156,0.18095480856273188
+LightGBM,"Hotels, 5 km","High-rise share, cell",0.0038391549256365687,0.16773924779776597
+LightGBM,Distance to interchange,"High-rise share, cell",0.0037416337883579556,0.16347838244371024
+LightGBM,Residents within 5 km (log),"High-rise share, cell",0.003373190402300335,0.1473804604711762
+LightGBM,"Petrol stations, 5 km","High-rise share, cell",0.0032387546512584195,0.1415067324779878
+LightGBM,Distance to hospital,"High-rise share, cell",0.0030268284585223994,0.13224731449492994
+LightGBM,"Road density, cell","High-rise share, cell",0.002773024315691978,0.12115817721577402
+LightGBM,Distance to city center,"High-rise share, cell",0.002750355857848801,0.12016775350508736
+LightGBM,"High-rise share, cell","Population density, cell (log)",0.0019921648489568673,0.08704109100201715

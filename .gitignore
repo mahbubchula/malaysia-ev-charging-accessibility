@@ -1,0 +1,18 @@
+# Secrets
+.env
+*.key
+
+# Raw downloads (obtain from the sources listed in README.md)
+data/raw/
+
+# Extra figure formats produced by code/08_figures.py
+figures/tiff/
+figures/svg/
+figures/contact_sheet.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
